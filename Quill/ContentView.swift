@@ -23,7 +23,8 @@ struct ContentView: View {
                     .multilineTextAlignment(.center)
                 HStack {
                     Spacer()
-                    Text(currentQuote?.quoteAuthor ?? "Unknown")
+                    Text(currentQuote?.quoteAuthor.isEmpty == false ? currentQuote!.quoteAuthor : "Unknown")
+
                         .fontWeight(.bold)
                         .fontDesign(.rounded)
                         .font(.subheadline)
